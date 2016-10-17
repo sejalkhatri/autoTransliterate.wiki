@@ -1,0 +1,3 @@
+Welcome to the autoTransliterate wiki!
+
+This is a desktop application(text editor) used for converting English script to Devanagari Script. It uses machine learning concepts by suggesting a script to the user preferred by him maximum times.[PyGtk](http://www.pygtk.org/) is used for creating a user Interface and communicate with back end python Scripting. XML is used to store the word frequencies and JSON format is used for ASCII mapping of letters.
